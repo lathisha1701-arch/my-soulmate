@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Valentine's Day Chellameaa ❤️</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            margin-top: 100px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 50px;
+        }
+
+        p {
+            font-size: 22px;
+            width: 70%;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 12px 30px;
+            font-size: 18px;
+            background: white;
+            color: #ff4b6e;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ffe6ec;
+            transform: scale(1.1);
+        }
+
+        #hiddenMessage {
+            display: none;
+            margin-top: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .heart {
+            position: absolute;
+            color: white;
+            animation: float 5s linear infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Happy Valentine's Day, Karthi ❤️</h1>
+
+        <p>
+            Dear Chellameaa,  
+            From the day we met,  
+            my life changed in the most beautiful way.  
+
+            You are my <b>Sunshine</b>,  
+            my happiness, my peace, and my biggest blessing.  
+
+            I will never forget the moment when <b>we are together</b>.  
+            That moment made me realize how lucky I am to have you.  
+
+            Love always,  
+            <b>Pondati</b> 💖
+        </p>
+
+        <button onclick="showMessage()">Click for My Heart 💌</button>
+
+        <div id="hiddenMessage">
+            Karthi, I Love You Forever and Always ❤️💍
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("hiddenMessage").style.display = "block";
+        }
+
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.fontSize = Math.random() * 20 + 20 + "px";
+            heart.style.animationDuration = Math.random() * 3 + 2 + "s";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+    <audio id="music">
+    <source src="/song.mpeg" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
